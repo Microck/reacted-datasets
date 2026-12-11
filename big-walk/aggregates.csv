@@ -1,0 +1,104 @@
+section,label,n,accounts,pro,mixed,anti,none
+Kind of post,Top posts,100,96,56,8,15,21
+Kind of post,Quotes,1638,1560,1052,99,107,380
+Kind of post,Replies,697,512,311,34,31,321
+Kind of post,Other posts with 5+ likes,42,40,23,0,0,19
+Language,English,2476,2138,1442,141,153,740
+Language,Other or no text,1,1,0,0,0,1
+Bio says,Pronouns in bio,359,301,168,29,50,112
+Bio says,Visual artist,223,199,123,15,23,62
+Bio says,Animator,26,20,19,1,1,5
+Bio says,Programmer,97,87,67,0,2,28
+Bio says,Game dev,188,140,116,9,6,57
+Bio says,Streamer,128,111,73,11,14,30
+Bio says,Writer,71,60,38,6,7,20
+Bio says,Musician,68,64,46,5,3,14
+Bio says,Political label,83,72,46,8,4,25
+Profile picture,Photo avatar,691,605,409,31,35,216
+Profile picture,Drawn avatar,1311,1113,730,93,99,389
+Profile picture,Anime-style avatar,792,642,422,59,66,245
+Profile picture,Anthro animal avatar,368,319,209,28,27,104
+Bio says,Queer / LGBTQ+ label,14,12,4,3,4,3
+Bio says,"Gay, lesbian, bi or other orientation",94,84,46,16,17,15
+Bio says,Trans or nonbinary,60,57,26,7,11,16
+Bio says,Pride or trans flag in name or bio,127,110,53,12,21,41
+Combined bio groups,Any LGBTQ+ label or pride flag,236,206,105,32,36,63
+Combined bio groups,Any of: pronouns / artist / LGBTQ+ label or flag,643,557,326,55,76,186
+View on the backlash,Supports,79,75,1,8,37,33
+View on the backlash,Opposes,1609,1473,1401,77,1,130
+View on the backlash,Mixed or conditional,13,13,0,6,2,5
+View on the backlash,Neutral report,33,32,0,4,2,27
+View on the backlash,Doesn't say,620,525,40,45,111,424
+View on the backlash,Unclear,123,118,0,1,0,122
+View on generative AI in general,Supports,62,62,47,3,0,12
+View on generative AI in general,Opposes,172,162,68,20,61,23
+View on generative AI in general,Mixed or conditional,302,296,230,26,2,44
+View on generative AI in general,Neutral report,113,108,58,3,1,51
+View on generative AI in general,Doesn't say,1796,1573,1034,89,87,586
+View on generative AI in general,Unclear,32,30,5,0,2,25
+View on requiring AI disclosure,Supports,146,132,11,61,22,52
+View on requiring AI disclosure,Opposes,44,42,38,0,0,6
+View on requiring AI disclosure,Mixed or conditional,20,20,15,2,0,3
+View on requiring AI disclosure,Neutral report,38,35,26,1,1,10
+View on requiring AI disclosure,Doesn't say,2197,1928,1344,74,129,650
+View on requiring AI disclosure,Unclear,32,32,8,3,1,20
+View on barring games with any AI from awards,Supports,4,4,0,2,2,0
+View on barring games with any AI from awards,Opposes,35,33,33,0,0,2
+View on barring games with any AI from awards,Mixed or conditional,3,3,1,0,0,2
+View on barring games with any AI from awards,Neutral report,10,9,3,1,0,6
+View on barring games with any AI from awards,Doesn't say,2416,2090,1402,138,151,725
+View on barring games with any AI from awards,Unclear,9,9,3,0,0,6
+Argues about disclosure,Yes,329,295,150,64,27,88
+Argues about disclosure,No,2144,1883,1292,75,126,651
+Argues about disclosure,Unclear,4,4,0,2,0,2
+Argues about double standards,Yes,1004,929,796,74,55,79
+Argues about double standards,No,1463,1285,646,67,97,653
+Argues about double standards,Unclear,10,10,0,0,1,9
+Argues it solved a problem,Yes,625,572,503,40,26,56
+Argues it solved a problem,No,1850,1622,938,101,127,684
+Argues it solved a problem,Unclear,2,2,1,0,0,1
+Argues about quality and craft,Yes,274,260,178,15,21,60
+Argues about quality and craft,No,2202,1915,1264,126,132,680
+Argues about quality and craft,Unclear,1,1,0,0,0,1
+Argues about jobs,Yes,115,108,86,4,5,20
+Argues about jobs,No,2359,2053,1355,137,147,720
+Argues about jobs,Unclear,3,3,1,0,1,1
+Argues about copyright,Yes,69,66,32,8,6,23
+Argues about copyright,No,2406,2083,1409,133,147,717
+Argues about copyright,Unclear,2,2,1,0,0,1
+Argues about the environment,Yes,41,41,16,9,6,10
+Argues about the environment,No,2428,2098,1424,131,145,728
+Argues about the environment,Unclear,8,8,2,1,2,3
+Calls for a boycott or refund,Yes,5,5,1,0,3,1
+Calls for a boycott or refund,No,2472,2135,1441,141,150,740
+Calls for barring the game from awards,Yes,1,1,0,0,1,0
+Calls for barring the game from awards,No,2476,2137,1442,141,152,741
+Calls for disclosure or rule changes,Yes,53,50,14,19,3,17
+Calls for disclosure or rule changes,No,2420,2102,1427,121,150,722
+Calls for disclosure or rule changes,Unclear,4,4,1,1,0,2
+Calls for supporting the developers,Yes,20,20,16,0,0,4
+Calls for supporting the developers,No,2457,2123,1426,141,153,737
+Talks about AI for code,Yes,872,801,657,66,43,106
+Talks about AI for code,No,1574,1390,772,72,107,623
+Talks about AI for code,Unclear,31,31,13,3,3,12
+Talks about AI for art and assets,Yes,202,188,131,10,11,50
+Talks about AI for art and assets,No,2270,1980,1309,131,141,689
+Talks about AI for art and assets,Unclear,5,5,2,0,1,2
+How a quote treats the post it quotes,Agrees,218,218,152,6,9,51
+How a quote treats the post it quotes,Argues against it,110,105,55,8,22,25
+How a quote treats the post it quotes,Corrects a fact,29,29,17,2,0,10
+How a quote treats the post it quotes,Adds context,1021,999,724,85,65,147
+How a quote treats the post it quotes,Mocks it,156,155,101,1,9,45
+How a quote treats the post it quotes,Shares it without comment,19,19,1,0,0,18
+How a quote treats the post it quotes,Mixed,3,3,2,0,0,1
+How a quote treats the post it quotes,Unclear,126,126,26,1,5,94
+How a quote treats the post it quotes,Not a quote,795,596,364,38,43,350
+Arguments in pro and anti posts,Disclosure,177,169,150,0,27,0
+Arguments in pro and anti posts,Double standards,851,800,796,0,55,0
+Arguments in pro and anti posts,It solved a problem,529,495,503,0,26,0
+Arguments in pro and anti posts,Quality and craft,199,191,178,0,21,0
+Arguments in pro and anti posts,Jobs,91,86,86,0,5,0
+Arguments in pro and anti posts,Copyright,38,38,32,0,6,0
+Arguments in pro and anti posts,Environment,22,22,16,0,6,0
+Arguments in pro and anti posts,Talks only about AI for code,588,558,555,0,33,0
+Arguments in pro and anti posts,Talks about AI art or assets,142,139,131,0,11,0

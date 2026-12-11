@@ -1,0 +1,122 @@
+section,label,n,accounts,pro,mixed,anti,none
+Kind of post,Replies to the post,332,328,181,7,77,67
+Kind of post,Quotes of the post,380,374,248,5,95,32
+Kind of post,Quotes of quotes,152,135,104,6,29,13
+Language,Spanish,725,665,476,17,154,78
+Language,English,94,93,47,1,28,18
+Language,Portuguese,4,4,1,0,1,2
+Language,Catalan,1,1,1,0,0,0
+Language,Basque,1,1,0,0,1,0
+Language,Italian,2,2,0,0,1,1
+Language,Dutch,3,3,0,0,3,0
+Language,Turkish,1,1,1,0,0,0
+Language,Arabic,1,1,1,0,0,0
+Language,Chinese,2,2,2,0,0,0
+Language,Other or no text,30,30,4,0,13,13
+Combined bio groups,Any of: pronouns / artist / LGBTQ+ label or flag,93,88,32,1,47,13
+Combined bio groups,2+ of: pronouns / artist / LGBTQ+ label or flag,15,15,0,0,12,3
+Combined bio groups,Any LGBTQ+ label or pride flag,31,29,8,0,19,4
+Combined bio groups,Programmer or game dev,154,138,116,2,20,16
+Combined bio groups,Dev who names a studio or released work,45,37,34,0,5,6
+Bio says,Pronouns in bio,44,42,9,1,26,8
+Bio says,Visual artist,34,33,15,0,15,4
+Bio says,Animator,7,7,2,0,4,1
+Bio says,Programmer,87,79,67,2,10,8
+Bio says,Game dev,79,70,59,0,11,9
+Bio says,Studio employee,4,4,3,0,1,0
+Bio says,Freelance,1,1,1,0,0,0
+Bio says,Hobbyist,11,10,7,0,3,1
+Bio says,Student,16,13,10,1,3,2
+Bio says,Content creator / YouTuber,40,34,29,2,7,2
+Bio says,Streamer,15,14,10,1,1,3
+Bio says,Writer,8,7,5,0,2,1
+Bio says,Musician,9,9,6,0,2,1
+Bio says,Journalist,1,1,1,0,0,0
+Bio says,Commissions open,6,6,3,0,2,1
+Bio says,Furry,5,4,2,0,2,1
+Bio says,Says they use AI,4,3,2,0,0,2
+Bio says,Political label,17,17,8,1,5,3
+Bio says,Religious label,5,5,2,0,1,2
+Bio says,Race / ethnicity label,1,1,0,0,1,0
+Bio says,Region: Spain,133,118,97,0,21,15
+Bio says,Region: Latin America,184,163,118,5,38,23
+Bio says,Region: English-speaking country,16,15,10,0,5,1
+Bio says,Region: Other country,22,22,15,2,1,4
+Bio says,Industry: names a studio or company,69,53,54,0,8,7
+Bio says,Industry: names a released work,17,16,10,1,2,4
+Bio says,Industry: job title only,179,169,124,4,31,20
+Profile picture,Anime-style avatar,258,246,142,4,76,36
+Profile picture,Anthro animal avatar,84,68,45,3,27,9
+Profile picture,Photo avatar,283,257,188,6,50,39
+Profile picture,Drawn avatar,403,381,231,8,113,51
+Profile picture,Human figure in avatar,646,597,410,12,139,85
+Profile picture,National flag in avatar,11,10,8,1,2,0
+Bio says,Queer / LGBTQ+ label,5,5,1,0,1,3
+Bio says,"Gay, lesbian, bi or other orientation",11,11,4,0,4,3
+Bio says,Trans or nonbinary,7,6,1,0,5,1
+Bio says,"Pride or trans flag in name, bio or avatar",20,18,4,0,15,1
+View on Alva coding with AI,Supports,275,271,260,2,8,5
+View on Alva coding with AI,Opposes,107,105,0,3,103,1
+View on Alva coding with AI,Mixed or conditional,20,20,15,4,0,1
+View on Alva coding with AI,Neutral report,43,43,13,0,7,23
+View on Alva coding with AI,Doesn't say,396,366,244,8,73,71
+View on Alva coding with AI,Unclear,23,23,1,1,10,11
+View on the backlash,Supports,38,36,0,1,37,0
+View on the backlash,Opposes,383,357,374,2,6,1
+View on the backlash,Mixed or conditional,1,1,0,0,1,0
+View on the backlash,Neutral report,9,9,3,0,2,4
+View on the backlash,Doesn't say,428,413,156,15,152,105
+View on the backlash,Unclear,5,5,0,0,3,2
+View on generative AI in general,Supports,53,51,51,1,1,0
+View on generative AI in general,Opposes,14,14,1,0,13,0
+View on generative AI in general,Mixed or conditional,86,86,69,12,3,2
+View on generative AI in general,Neutral report,14,14,8,0,4,2
+View on generative AI in general,Doesn't say,694,647,404,5,177,108
+View on generative AI in general,Unclear,3,3,0,0,3,0
+Who they insult,Nobody,568,546,321,15,128,104
+Who they insult,The critics,208,193,206,0,2,0
+Who they insult,Alva,66,66,1,0,65,0
+Who they insult,Alva's defenders,7,7,0,0,5,2
+Who they insult,Both sides,9,9,5,3,0,1
+Who they insult,Unclear,6,6,0,0,1,5
+Tone,Serious,614,579,409,17,121,67
+Tone,Meme or joke,182,176,84,1,63,34
+Tone,Sarcastic or ironic,53,53,39,0,14,0
+Tone,Unclear,15,15,1,0,3,11
+Which AI they talk about,AI for code,294,289,201,9,50,34
+Which AI they talk about,AI for art and assets,18,18,11,0,6,1
+Which AI they talk about,Contrasts code with art,55,55,51,1,1,2
+Which AI they talk about,"Code and art, no contrast",14,14,11,0,3,0
+Which AI they talk about,"AI, unspecified",209,205,136,7,54,12
+Which AI they talk about,No AI mentioned,274,262,123,1,87,63
+Topic,About the AI use,781,728,522,18,173,68
+Topic,About Alva or the drama only,65,65,10,0,26,29
+Topic,Image or video only,9,9,1,0,2,6
+Topic,Off topic,4,4,0,0,0,4
+Topic,Unclear,5,5,0,0,0,5
+Steam disclosure,Says he disclosed it properly,26,26,22,0,0,4
+Steam disclosure,Criticises his disclosure,9,9,0,1,8,0
+Steam disclosure,Doesn't say,829,766,511,17,193,108
+Steam's AI rules,Criticises the rules,1,1,1,0,0,0
+Steam's AI rules,Doesn't say,863,795,532,18,201,112
+Says they will,Boycott or unfollow,14,14,2,0,12,0
+Says they will,Buy or support,7,6,6,0,0,1
+Says they will,Nothing,841,776,524,18,189,110
+Says they will,Unclear,2,2,1,0,0,1
+Says in the post that they,Program,26,26,17,3,3,3
+Says in the post that they,Make games,12,11,9,0,0,3
+Says in the post that they,Program and make games,4,4,4,0,0,0
+Says in the post that they,Have no dev experience,2,2,1,0,1,0
+Says in the post that they,Doesn't say,819,758,501,15,197,106
+Knew Alva before,Says they knew him,85,84,22,1,48,14
+Knew Alva before,Says they didn't,2,2,1,0,1,0
+Knew Alva before,Doesn't say,777,719,510,17,152,98
+Arguments in pro and anti posts,Double standards,238,229,220,0,18,0
+Arguments in pro and anti posts,It saves time,146,141,135,0,11,0
+Arguments in pro and anti posts,Quality and craft,159,157,96,0,63,0
+Arguments in pro and anti posts,Jobs,29,28,27,0,2,0
+Arguments in pro and anti posts,Copyright,10,10,2,0,8,0
+Arguments in pro and anti posts,Environment,30,30,19,0,11,0
+Arguments in pro and anti posts,Alva's bird shelter,23,23,18,0,5,0
+Arguments in pro and anti posts,Insults the other side,276,261,206,0,70,0
+Arguments in pro and anti posts,Talks only about AI for code,251,246,201,0,50,0
