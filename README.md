@@ -1,6 +1,6 @@
 # Reacted Datasets
 
-Full public datasets behind **[reacted.micr.dev](https://reacted.micr.dev)** — labelled X (Twitter) reactions to AI use in video game development.
+Full public datasets behind **[reacted.micr.dev](https://reacted.micr.dev)**
 
 ## Studies included
 
